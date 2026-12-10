@@ -6,13 +6,13 @@
 <path d="M44 116h1112" stroke="#344457" stroke-width="2"/>
 <g fill="#64778d"><circle cx="76" cy="84" r="7"/><circle cx="102" cy="84" r="7"/><circle cx="128" cy="84" r="7"/></g>
 <g font-family="DejaVu Sans Mono, monospace">
-<text x="1108" y="91" text-anchor="end" font-size="19" fill="#a4b3c5">http.nix / build-failed</text>
-<text x="76" y="182" font-size="26" fill="#a4b3c5">$ nix build .#hope</text>
+<text x="1108" y="91" text-anchor="end" font-size="24" fill="#a4b3c5">http.nix / build-failed</text>
+<text x="76" y="182" font-size="34" fill="#a4b3c5">$ nix build .#hope</text>
 <text x="72" y="360" font-size="57" font-weight="bold" fill="#e9a2ac">BUILD FAILED</text>
-<text x="76" y="545" font-size="31" fill="#eef3f8">Build failed</text>
-<text x="76" y="602" font-size="25" fill="#a4b3c5">builder exited with code 1</text>
-<text x="76" y="699" font-size="18" fill="#a4b3c5">declarative systems. imperative feelings.</text>
-<text x="1108" y="699" text-anchor="end" font-size="18" fill="#e9a2ac">http.nix</text>
+<text x="76" y="545" font-size="44" fill="#eef3f8">Build failed</text>
+<text x="76" y="602" font-size="36" fill="#a4b3c5">builder exited with code 1</text>
+<text x="76" y="699" font-size="24" fill="#a4b3c5">declarative systems. imperative feelings.</text>
+<text x="1108" y="699" text-anchor="end" font-size="24" fill="#e9a2ac">http.nix</text>
 </g>
 <g stroke="#e9a2ac" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m80 390 80 80m0-80-80 80"/></g>
 </svg>

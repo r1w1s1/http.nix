@@ -11,7 +11,7 @@ button { cursor: pointer; padding: .55rem .75rem; }
 button:hover, button[aria-pressed="true"] { background: var(--blue); color: var(--bg); border-color: var(--blue); }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
 [hidden] { display: none !important; }
-.site-header { display: flex; justify-content: space-between; align-items: center; padding-block: 1.6rem; border-bottom: 1px solid var(--line); }
+.site-header { display: flex; justify-content: space-between; align-items: center; padding-block: .8rem; border-bottom: 1px solid var(--line); }
 .wordmark { font: 700 1.6rem ui-monospace, monospace; color: var(--ink); text-decoration: none; }
 .wordmark span { color: var(--blue); }
 .intro { padding-block: 1.5rem 1rem; }
@@ -25,16 +25,16 @@ label { display: block; font-weight: 600; margin-bottom: .5rem; }
 input[type="search"] { display: block; width: 100%; padding: .9rem 1rem; }
 .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .9rem; }
 #result-count { font-size: .85rem; min-height: 1.4em; }
-.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.3rem; }
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.3rem; align-items: start; }
 .card { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--panel); }
 .art-link { display: block; background: #101720; }
-.card img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; }
+.card img { display: block; width: 100%; height: auto; }
 .card-body { padding: 1rem; }
 .card .eyebrow { margin: 0; }
 h2 { font-size: 1.05rem; margin: .4rem 0 1rem; }
 h2 a { text-decoration: none; color: var(--ink); }
 .copy-buttons { display: flex; flex-wrap: wrap; gap: .4rem; }
-.copy-buttons button { font-size: .8rem; }
+.copy-buttons button { font-size: .8rem; min-height: 2.75rem; }
 .copy-buttons { display: none; }
 .js .copy-buttons { display: flex; }
 .direct-link { display: inline-block; margin-top: .8rem; font-size: .8rem; }

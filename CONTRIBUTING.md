@@ -6,8 +6,11 @@ complexity. No backend, framework, external fonts, or package manager is needed.
 ## Add a reaction
 
 1. Choose a short lowercase hyphenated slug, or a status code such as `404`.
-2. Add `static/<slug>.png`. Prefer a readable 1200 × 800 PNG; keep it reasonably
-   small. Keep editable original sources in `artwork/` when available.
+2. Add `static/<slug>.png`. Terminal cards, illustrations, and memes are welcome;
+   no shared artwork template or aspect ratio is required. The gallery preserves
+   each image's natural proportions. Keep files reasonably small, set their actual
+   dimensions in metadata, and check text readability at typical GitHub PR embed
+   widths (about 600px). Keep editable original sources in `artwork/` when available.
 3. Copy a file in `content/reactions/` to `<slug>.md`. Its opening JSON object is
    Hugo front matter. Set `title`, `description`, `weight` (gallery order),
    `category` (`http`, `developer`, or `meme`), `category_label`, `image`,
