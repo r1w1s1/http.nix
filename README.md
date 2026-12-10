@@ -37,6 +37,11 @@ hugo --minify --panicOnWarning  # Direct build inside nix develop
 sh artwork/render.sh      # Optional: regenerate prototype PNGs inside nix develop
 ```
 
+Production HTML stays unminified to retain fully quoted social metadata; the
+`--minify` flag still enables minification for other formats. The temporary
+`/test/card-a/` and `/test/card-b/` pages remain as X composer regression controls
+until production composer testing is complete.
+
 ## Structure
 
 - `content/reactions/`: declarative JSON front matter and short descriptions.

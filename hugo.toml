@@ -4,6 +4,9 @@ title = 'http.nix'
 disableKinds = ['taxonomy', 'term', 'RSS']
 enableRobotsTXT = true
 
+[minify]
+disableHTML = true
+
 [outputs]
 home = ['HTML']
 
