@@ -16,6 +16,11 @@
   <meta property="og:image" content="{{ . | absURL }}">
   <meta property="og:image:alt" content="{{ $.Params.alt }}">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ $.Title }} · http.nix">
+  <meta name="twitter:description" content="{{ $description }}">
+  <meta name="twitter:image" content="{{ . | absURL }}">
+  <meta name="twitter:image:alt" content="{{ $.Params.alt }}">
+  <meta name="twitter:url" content="{{ $.Permalink }}">
   {{ end }}
   <script src="{{ "site.js" | relURL }}" defer></script>
 </head>
