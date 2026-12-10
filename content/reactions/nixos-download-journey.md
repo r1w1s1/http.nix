@@ -7,6 +7,10 @@
   "image": "nixos-download-journey.png",
   "image_width": 1254,
   "image_height": 1254,
+  "social_image": "social/nixos-download-journey-1200x600.png",
+  "social_image_width": 1200,
+  "social_image_height": 600,
+  "social_image_type": "image/png",
   "alt": "Three panels: a NixOS user celebrates Download for Linux, discovers only .deb and .rpm options, then writes a Nix package derivation.",
   "tags": [
     "nixos",

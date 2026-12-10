@@ -23,4 +23,21 @@ rights to third-party trademarks or imply endorsement.
 - A gallery listing or copy button is not a license grant. Confirm applicable
   rights before redistributing, modifying, or commercially using this meme.
 
+### Controlled social-preview test
+
+`static/social/nixos-download-journey-1200x600.png` is a derivative of the imported
+meme and carries the **same separate rights notice**, not the original-art license.
+It contains the complete meme, resized proportionally to 600 × 600 and centered
+on a 1200 × 600 `#101720` background, without cropping or stretching. The lossless
+PNG is 459,395 bytes (under 500 KB). Reproduce with existing pinned ImageMagick:
+
+```sh
+nix develop --command sh artwork/render-social-preview.sh
+```
+
+Only this reaction's Open Graph/Twitter image uses the derivative. The original
+PNG, gallery/detail images, copy-image embeds and permanent original URL remain
+unchanged. X composer preview behavior is an external test, not guaranteed by
+valid metadata. Other reactions retain their existing social images.
+
 Nix/NixOS names and any third-party marks remain with their respective owners.
