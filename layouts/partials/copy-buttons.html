@@ -1,5 +1,6 @@
-<div class="copy-buttons" data-image="{{ .Params.image | absURL }}" data-title="{{ .Title }}">
-  <button type="button" data-copy="url" aria-label="Copy image URL: {{ .Title }}">Copy URL</button>
+<div class="copy-buttons" data-image="{{ .Params.image | absURL }}" data-page="{{ .Permalink }}" data-title="{{ .Title }}">
+  <button type="button" data-copy="url" aria-label="Copy image URL: {{ .Title }}">Copy Image URL</button>
+  <button type="button" data-copy="page" aria-label="Copy page URL: {{ .Title }}">Copy Page URL</button>
   <button type="button" data-copy="markdown" aria-label="Copy Markdown: {{ .Title }}">Copy Markdown</button>
-  <button type="button" data-copy="html" aria-label="Copy HTML: {{ .Title }}">HTML</button>
+  <button type="button" data-copy="html" aria-label="Copy HTML: {{ .Title }}">Copy HTML</button>
 </div>

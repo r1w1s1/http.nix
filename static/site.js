@@ -38,8 +38,8 @@ let statusTimer;
 document.addEventListener("click", async event => {
   const button = event.target.closest("[data-copy]");
   if (!button) return;
-  const { image, title } = button.closest("[data-image]").dataset;
-  let text = image;
+  const { image, page, title } = button.closest("[data-image]").dataset;
+  let text = button.dataset.copy === "page" ? page : image;
   if (button.dataset.copy === "markdown") text = `![${escapeMarkdown(title)}](${image})`;
   if (button.dataset.copy === "html") text = `<img src="${escapeHTML(image)}" alt="${escapeHTML(title)}">`;
   try {
