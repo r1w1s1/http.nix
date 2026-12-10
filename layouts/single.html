@@ -1,0 +1,14 @@
+{{ define "main" }}
+<nav class="back"><a href="{{ site.Home.RelPermalink }}">← All reactions</a></nav>
+<article class="reaction">
+  <p class="eyebrow">{{ .Params.category_label }}</p>
+  <h1>{{ .Title }}</h1>
+  <p>{{ .Description }}</p>
+  <a href="{{ .Params.image | relURL }}"><img class="full-image" src="{{ .Params.image | relURL }}" alt="{{ .Params.alt }}" width="{{ .Params.image_width }}" height="{{ .Params.image_height }}"></a>
+  {{ partial "copy-buttons.html" . }}
+  <p><a href="{{ .Params.image | relURL }}">Open original PNG ↗</a> · Permanent image URL:</p>
+  <input class="permanent-url" type="text" readonly aria-label="Permanent image URL" value="{{ .Params.image | absURL }}">
+  <div class="prose">{{ .Content }}</div>
+  <p class="muted">{{ .Params.rights }}</p>
+</article>
+{{ end }}

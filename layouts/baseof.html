@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}http.nix</title>
+  {{ $description := .Description | default site.Params.description }}
+  <meta name="description" content="{{ $description }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="stylesheet" href="{{ "style.css" | relURL }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ .Title }} · http.nix">
+  <meta property="og:description" content="{{ $description }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  {{ with .Params.image }}
+  <meta property="og:image" content="{{ . | absURL }}">
+  <meta property="og:image:alt" content="{{ $.Params.alt }}">
+  <meta name="twitter:card" content="summary_large_image">
+  {{ end }}
+  <script src="{{ "site.js" | relURL }}" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="{{ site.Home.RelPermalink }}">http<span>.nix</span></a>
+    <a href="https://github.com/r1w1s1/http.nix">Source ↗</a>
+  </header>
+  <main id="main" class="wrap">{{ block "main" . }}{{ end }}</main>
+  <footer class="wrap">
+    <p>Made for the thread. Built with Nix + Hugo.</p>
+    <p>Prototype artwork: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> ·
+    <a href="https://github.com/r1w1s1/http.nix/blob/main/ARTWORK.md">Artwork &amp; meme rights</a> · Unofficial, not affiliated with NixOS.</p>
+  </footer>
+  <p id="copy-status" role="status" aria-live="polite"></p>
+  <dialog id="copy-fallback" aria-labelledby="copy-heading">
+    <h2 id="copy-heading">Copy manually</h2>
+    <p>Clipboard access is unavailable. Select the text below and copy it.</p>
+    <textarea id="copy-text" aria-label="Text to copy" readonly rows="4"></textarea>
+    <form method="dialog"><button>Done</button></form>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,11 @@
+baseURL = 'https://r1w1s1.github.io/http.nix/'
+locale = 'en'
+title = 'http.nix'
+disableKinds = ['taxonomy', 'term', 'RSS']
+enableRobotsTXT = true
+
+[outputs]
+home = ['HTML']
+
+[params]
+description = 'HTTP status codes and developer reactions, the Nix way.'

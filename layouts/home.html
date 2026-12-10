@@ -1,0 +1,38 @@
+{{ define "main" }}
+<section class="intro">
+  <p class="eyebrow">REPRODUCIBLE REACTIONS</p>
+  <h1>For every status, a state of mind.</h1>
+  <p>{{ site.Params.description }}</p>
+  <p class="muted">Find it. Copy it. Drop it in the thread.</p>
+</section>
+<section aria-label="Reaction gallery">
+  <div id="discovery" hidden>
+    <label for="search">Find a reaction</label>
+    <input id="search" type="search" placeholder="Search codes, reactions, or tags…" autocomplete="off">
+    <div class="filters" role="group" aria-label="Category">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="http" aria-pressed="false">HTTP statuses</button>
+      <button type="button" data-filter="developer" aria-pressed="false">Developer reactions</button>
+      <button type="button" data-filter="meme" aria-pressed="false">Memes</button>
+    </div>
+    <p id="result-count" class="muted" role="status"></p>
+  </div>
+  <noscript><p>All reactions are listed below. Enable JavaScript for search and copy buttons; image links work without it.</p></noscript>
+  <div class="gallery">
+  {{ range sort (where site.RegularPages "Section" "reactions") "Weight" }}
+    <article class="card" data-category="{{ .Params.category }}" data-search="{{ .Title }} {{ .Description }} {{ delimit .Params.tags " " }}">
+      <a class="art-link" href="{{ .RelPermalink }}" aria-label="View {{ .Title }}">
+        <img src="{{ .Params.image | relURL }}" alt="{{ .Params.alt }}" width="{{ .Params.image_width }}" height="{{ .Params.image_height }}" loading="lazy" decoding="async">
+      </a>
+      <div class="card-body">
+        <p class="eyebrow">{{ .Params.category_label }}</p>
+        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        {{ partial "copy-buttons.html" . }}
+        <a class="direct-link" href="{{ .Params.image | relURL }}">Open PNG ↗</a>
+      </div>
+    </article>
+  {{ end }}
+  </div>
+  <p id="no-results" hidden>No reactions found. Try a different search or category.</p>
+</section>
+{{ end }}

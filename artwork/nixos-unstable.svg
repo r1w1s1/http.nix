@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Original terminal-style prototype: NixOS unstable. $ nix flake update. living one rebuild ahead.">
+<title>NixOS unstable</title>
+<rect width="1200" height="800" fill="#101720"/>
+<path d="M0 0h1200v12H0z" fill="#e8bd8b"/>
+<rect x="44" y="52" width="1112" height="688" rx="18" fill="#182330" stroke="#344457" stroke-width="2"/>
+<path d="M44 116h1112" stroke="#344457" stroke-width="2"/>
+<g fill="#64778d"><circle cx="76" cy="84" r="7"/><circle cx="102" cy="84" r="7"/><circle cx="128" cy="84" r="7"/></g>
+<g font-family="DejaVu Sans Mono, monospace">
+<text x="1108" y="91" text-anchor="end" font-size="19" fill="#a4b3c5">http.nix / nixos-unstable</text>
+<text x="76" y="182" font-size="26" fill="#a4b3c5">$ nix flake update</text>
+<text x="72" y="360" font-size="68" font-weight="bold" fill="#e8bd8b">UNSTABLE</text>
+<text x="76" y="545" font-size="31" fill="#eef3f8">NixOS unstable</text>
+<text x="76" y="602" font-size="25" fill="#a4b3c5">living one rebuild ahead</text>
+<text x="76" y="699" font-size="18" fill="#a4b3c5">declarative systems. imperative feelings.</text>
+<text x="1108" y="699" text-anchor="end" font-size="18" fill="#e8bd8b">http.nix</text>
+</g>
+<g stroke="#e8bd8b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m65 440 25-30 25 35 25-55 25 45 25-25"/></g>
+</svg>
